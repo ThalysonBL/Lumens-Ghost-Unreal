@@ -1,0 +1,30 @@
+﻿# Build e temporários
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+Build/
+
+# Logs e backups
+*.log
+*.tlog
+*.tmp
+*.bak
+*.old
+
+# Arquivos de IDEs
+.vscode/
+.idea/
+*.VC.db
+*.VC.opendb
+*.sln
+*.sdf
+*.opensdf
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+
+# Plugins gerados
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
